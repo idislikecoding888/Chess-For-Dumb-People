@@ -1,0 +1,20 @@
+CHESS FOR DUMB PEOPLE — PAWN ASSET IMPORT
+
+pawn_idle.fbx
+- Import As: Scene
+- Keep animation import enabled. This is the skinned master Pawn scene and contains the Idle clip.
+
+Every FBX in animations/
+- Import As: Animation Library
+- Reimport after changing Import As.
+
+Animation files:
+- pawn_run.fbx
+- pawn_falling.fbx
+- pawn_landing.fbx
+- pawn_catapult_launch.fbx
+- pawn_get_up.fbx
+- pawn_victory.fbx
+- pawn_losing.fbx
+
+The game loads these AnimationLibrary resources and attaches them to the AnimationPlayer inside pawn_idle.fbx at runtime.
